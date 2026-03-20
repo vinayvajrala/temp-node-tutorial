@@ -5,3 +5,5 @@ if (amount<10){
 }else{
     console.log("big number")
 }
+
+//adding another line to check the commit
