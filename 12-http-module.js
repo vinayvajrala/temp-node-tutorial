@@ -6,7 +6,7 @@ const server = http.createServer((req, res) => {
     return res.end("Welcome to our home pae"); //added return to not have the server throw error
   }
   if (req.url === "/about") {
-    return res.end("welcome to about pae");
+    return res.end("welcome to about page");
   }
   return res.end(`
     <h1>Oops!!</h1>
